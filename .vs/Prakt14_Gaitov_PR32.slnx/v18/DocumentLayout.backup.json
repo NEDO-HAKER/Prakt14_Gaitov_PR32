@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u043B\u0435\u043D\u0430\\source\\repos\\Prakt14_Gaitov_PR32\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{83E7AA80-5AB1-45B7-BA53-DCBD0AE19BEF}|Prakt14_Gaitov_PR32\\Prakt14_Gaitov_PR32.vcxproj|C:\\Users\\\u0410\u043B\u0435\u043D\u0430\\source\\repos\\Prakt14_Gaitov_PR32\\Prakt14_Gaitov_PR32\\Prakt14_Gaitov_PR32.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{83E7AA80-5AB1-45B7-BA53-DCBD0AE19BEF}|Prakt14_Gaitov_PR32\\Prakt14_Gaitov_PR32.vcxproj|solutionrelative:Prakt14_Gaitov_PR32\\Prakt14_Gaitov_PR32.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18A61028-DCED-4AE0-A860-B1B4ECCBC4AD}|Prakt14_V2_Gaitov_PR32\\Prakt14_V2_Gaitov_PR32.vcxproj|C:\\Users\\\u0410\u043B\u0435\u043D\u0430\\source\\repos\\Prakt14_Gaitov_PR32\\Prakt14_V2_Gaitov_PR32\\Prakt14_V2_Gaitov_PR32.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{18A61028-DCED-4AE0-A860-B1B4ECCBC4AD}|Prakt14_V2_Gaitov_PR32\\Prakt14_V2_Gaitov_PR32.vcxproj|solutionrelative:Prakt14_V2_Gaitov_PR32\\Prakt14_V2_Gaitov_PR32.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Prakt14_V2_Gaitov_PR32.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043D\u0430\\source\\repos\\Prakt14_Gaitov_PR32\\Prakt14_V2_Gaitov_PR32\\Prakt14_V2_Gaitov_PR32.cpp",
+              "RelativeDocumentMoniker": "Prakt14_V2_Gaitov_PR32\\Prakt14_V2_Gaitov_PR32.cpp",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043D\u0430\\source\\repos\\Prakt14_Gaitov_PR32\\Prakt14_V2_Gaitov_PR32\\Prakt14_V2_Gaitov_PR32.cpp",
+              "RelativeToolTip": "Prakt14_V2_Gaitov_PR32\\Prakt14_V2_Gaitov_PR32.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-17T06:09:20.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Prakt14_Gaitov_PR32.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043D\u0430\\source\\repos\\Prakt14_Gaitov_PR32\\Prakt14_Gaitov_PR32\\Prakt14_Gaitov_PR32.cpp",
+              "RelativeDocumentMoniker": "Prakt14_Gaitov_PR32\\Prakt14_Gaitov_PR32.cpp",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043D\u0430\\source\\repos\\Prakt14_Gaitov_PR32\\Prakt14_Gaitov_PR32\\Prakt14_Gaitov_PR32.cpp",
+              "RelativeToolTip": "Prakt14_Gaitov_PR32\\Prakt14_Gaitov_PR32.cpp",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-16T04:25:45.549Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

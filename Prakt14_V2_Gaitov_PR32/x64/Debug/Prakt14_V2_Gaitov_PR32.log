@@ -1,0 +1,10 @@
+﻿  Prakt14_V2_Gaitov_PR32.cpp
+C:\Users\Алена\source\repos\Prakt14_Gaitov_PR32\Prakt14_V2_Gaitov_PR32\Prakt14_V2_Gaitov_PR32.cpp(25,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Users\Алена\source\repos\Prakt14_Gaitov_PR32\Prakt14_V2_Gaitov_PR32\Prakt14_V2_Gaitov_PR32.cpp(30,24): warning C4311: приведение типов: усечение указателя из "LPVOID" в "int"
+C:\Users\Алена\source\repos\Prakt14_Gaitov_PR32\Prakt14_V2_Gaitov_PR32\Prakt14_V2_Gaitov_PR32.cpp(30,24): warning C4302: приведение типов: усечение из "LPVOID" к "int"
+C:\Users\Алена\source\repos\Prakt14_Gaitov_PR32\Prakt14_V2_Gaitov_PR32\Prakt14_V2_Gaitov_PR32.cpp(48,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Users\Алена\source\repos\Prakt14_Gaitov_PR32\Prakt14_V2_Gaitov_PR32\Prakt14_V2_Gaitov_PR32.cpp(82,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Users\Алена\source\repos\Prakt14_Gaitov_PR32\Prakt14_V2_Gaitov_PR32\Prakt14_V2_Gaitov_PR32.cpp(84,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Users\Алена\source\repos\Prakt14_Gaitov_PR32\Prakt14_V2_Gaitov_PR32\Prakt14_V2_Gaitov_PR32.cpp(86,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Users\Алена\source\repos\Prakt14_Gaitov_PR32\Prakt14_V2_Gaitov_PR32\Prakt14_V2_Gaitov_PR32.cpp(88,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Prakt14_V2_Gaitov_PR32.vcxproj -> C:\Users\Алена\source\repos\Prakt14_Gaitov_PR32\x64\Debug\Prakt14_V2_Gaitov_PR32.exe
